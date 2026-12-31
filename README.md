@@ -10,6 +10,8 @@ I'm a Kotlin Multiplatform developer focused on Android and iOS. My projects exp
 
 [**Image Compressor**](https://github.com/SriZan12/Image-Compressor) — A privacy-first Android app for local image compression, built with Kotlin and Jetpack Compose.
 
+[**Dotkip**](https://github.com/SriZan12/Dotkip) — An offline QR code generator and reader for Android and iOS, built with Compose Multiplatform.
+
 [**Prompt2Page workflow**](https://github.com/SriZan12/P2P) — An engineering workflow for a project aiming to help TU BCA and BSc CSIT students prepare evidence-backed major project reports.
 
 ## Technologies in my projects
