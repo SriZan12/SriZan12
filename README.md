@@ -8,7 +8,7 @@ I'm a Kotlin Multiplatform developer focused on Android and iOS. My projects exp
 
 [**Limitr**](https://github.com/SriZan12/Limitr) — An Android app blocker with timers and scheduled intervals, built with Kotlin and Room. · [Google Play](https://play.google.com/store/apps/details?id=com.khadka.Limitr)
 
-[**Image Compressor**](https://github.com/SriZan12/Image-Compressor) — A privacy-first Android app for local image compression, built with Kotlin and Jetpack Compose. · [Google Play: Shrink](https://play.google.com/store/apps/details?id=com.khadka.shrink)
+[**Shrink**](https://github.com/SriZan12/Shrink) — A privacy-first Android app for local image compression, built with Kotlin and Jetpack Compose. · [Google Play: Shrink](https://play.google.com/store/apps/details?id=com.khadka.shrink)
 
 [**Dotkip**](https://github.com/SriZan12/Dotkip) — An offline QR code generator and reader for Android and iOS, built with Compose Multiplatform. · [Google Play](https://play.google.com/store/apps/details?id=app.dotkip)
 
